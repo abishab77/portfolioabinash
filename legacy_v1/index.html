@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Junior Developer Portfolio - Java, SQL, HTML, CSS, JavaScript. View projects and experience.">
+    <title>Abish | Junior Developer Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-theme');
+        }
+    </script>
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="#hero" class="logo">&lt;Dev/&gt;</a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#certifications" class="nav-link">Certificates</a>
+
+                <div class="nav-actions">
+                    <button id="themeToggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="ph ph-moon"></i>
+                    </button>
+                    <a href="#contact" class="btn btn-primary nav-cta">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="mobile-controls">
+                <button id="themeToggleMobile" class="theme-toggle mobile-only" aria-label="Toggle Dark Mode">
+                    <i class="ph ph-moon"></i>
+                </button>
+                <button class="mobile-toggle" aria-label="Toggle Navigation">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content fade-in-section">
+
+                    <h1 class="hero-title">I'm <span class="highlight-text">Abish</span>,<br>Junior Developer.</h1>
+                    <p class="hero-subtitle">Specializing in Java, SQL, and Modern Web Technologies. Building clean,
+                        fast, and coding-centric web experiences.</p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual fade-in-section delay-2">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span
+                                style="margin-left:auto; font-size: 0.8em; opacity: 0.6; color: #fff;">main.java</span>
+                        </div>
+                        <div class="window-body">
+                            <span class="code-line"><span class="keyword">public class</span> <span
+                                    class="class-name">Developer</span> {</span>
+                            <span class="code-line"> <span class="keyword">String</span> vibe = <span
+                                    class="string">"Coding + AI"</span>;</span>
+                            <span class="code-line"> </span>
+                            <span class="code-line"> <span class="keyword">void</span> <span
+                                    class="function">boostProductivity</span>() {</span>
+                            <span class="code-line"> <span class="comment">// Leveraging AI for cleaner
+                                    code</span></span>
+                            <span class="code-line"> use(GPT, Gemini, Kiro);</span>
+                            <span class="code-line"> buildAwesomeThings();</span>
+                            <span class="code-line"> }</span>
+                            <span class="code-line">}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-bg-decoration"></div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container about-grid">
+                <div class="about-image-wrapper fade-in-section">
+                    <div class="about-image-placeholder">
+                        <i class="ph ph-user-circle"></i>
+                    </div>
+                </div>
+                <div class="about-content fade-in-section delay-1">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="about-text">
+                        I am a passionate Junior Developer with a strong foundation in <span class="code-text">Core
+                            Java</span>, <span class="code-text">SQL</span>, and Web Development.
+                        I bridge the gap between backend logic and frontend design.
+                    </p>
+                    <p class="about-text">
+                        <strong>My Coding Vibe:</strong> I embrace the future of development by pairing my logic with AI
+                        tools like <span class="highlight-text">ChatGPT, Gemini, Copilot, and Kiro</span>. This
+                        "AI-Assisted" workflow allows me to write cleaner code, solve bugs faster, and deliver
+                        high-quality solutions efficiently.
+                    </p>
+
+                    <div class="about-info">
+                        <div class="info-item">
+                            <h3 class="info-title">Education</h3>
+                            <p style="color: var(--text-secondary);">Bachelor's in Computer Applications (BCA)</p>
+                        </div>
+                        <div class="info-item">
+                            <h3 class="info-title">Interests</h3>
+                            <p style="color: var(--text-secondary);">Coding with AI, Tech Blogging, Open Source</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section bg-alt">
+            <div class="container">
+                <h2 class="section-title center">Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card fade-in-section">
+                        <i class="ph ph-coffee" style="color: #f89820;"></i>
+                        <h3>Core Java</h3>
+                        <p>OOPs, Collections, Multithreading</p>
+                    </div>
+                    <div class="skill-card fade-in-section delay-1">
+                        <i class="ph ph-database" style="color: #00758f;"></i>
+                        <h3>SQL</h3>
+                        <p>MySQL, Queries, Database Design</p>
+                    </div>
+                    <div class="skill-card fade-in-section delay-2">
+                        <i class="ph ph-code" style="color: #e34c26;"></i>
+                        <h3>Web Dev</h3>
+                        <p>HTML, CSS, JS, Bootstrap</p>
+                    </div>
+                    <div class="skill-card fade-in-section">
+                        <i class="ph ph-robot" style="color: #2D6CDF;"></i>
+                        <h3>AI Tools</h3>
+                        <p>ChatGPT, Gemini, Copilot</p>
+                    </div>
+                    <div class="skill-card fade-in-section delay-1">
+                        <i class="ph ph-git-branch" style="color: #f1502f;"></i>
+                        <h3>Git & GitHub</h3>
+                        <p>Version Control</p>
+                    </div>
+                    <div class="skill-card fade-in-section delay-2">
+                        <i class="ph ph-lightning" style="color: #FFD700;"></i>
+                        <h3>Productivity</h3>
+                        <p>VS Code, fast debugging</p>
+                    </div>
+                    <div class="skill-card fade-in-section">
+                        <i class="ph ph-gear-six" style="color: #FF6600;"></i>
+                        <h3>n8n Automation</h3>
+                        <p>Workflows, API Integrations</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title center">Projects</h2>
+                <div class="projects-grid">
+                    <!-- Freelance -->
+                    <article class="project-card highlight-project fade-in-section">
+                        <div class="project-thumb" style="background-image: url('assets/blesty.png')"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">Blesty Studio</h3>
+                            <p class="project-desc">Portfolio website for a design studio with a dark, artistic theme.
+                            </p>
+                            <div class="project-stack">
+                                <span>HTML</span><span>CSS</span><span>Animation</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="link-item">View Details <i class="ph ph-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <a href="project-details.html?id=blesty" class="project-card-link"
+                            aria-label="View Project"></a>
+                    </article>
+
+                    <article class="project-card highlight-project fade-in-section delay-1">
+                        <div class="project-thumb" style="background-image: url('assets/shantha.png')"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">Shantha Aluminium</h3>
+                            <p class="project-desc">Professional shop portfolio showcasing aluminium products.</p>
+                            <div class="project-stack">
+                                <span>Bootstrap</span><span>Responsive</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="link-item">View Details <i class="ph ph-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <a href="project-details.html?id=shantha" class="project-card-link"
+                            aria-label="View Project"></a>
+                    </article>
+
+                    <article class="project-card highlight-project fade-in-section delay-2">
+                        <div class="project-thumb" style="background-image: url('assets/autointelii.png')"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">Autointelii Startup</h3>
+                            <p class="project-desc">Modern minimalist website for an IT startup company.</p>
+                            <div class="project-stack">
+                                <span>React</span><span>Modern UI</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="link-item">View Details <i class="ph ph-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <a href="project-details.html?id=autointelii" class="project-card-link"
+                            aria-label="View Project"></a>
+                    </article>
+
+                    <article class="project-card highlight-project fade-in-section">
+                        <div class="project-thumb" style="background-image: url('assets/huamanlly.png')"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">Huamanlly Textile</h3>
+                            <p class="project-desc">Elegant textile company website focusing on sustainability.</p>
+                            <div class="project-stack">
+                                <span>SCSS</span><span>Design</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="link-item">View Details <i class="ph ph-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <a href="project-details.html?id=huamanlly" class="project-card-link"
+                            aria-label="View Project"></a>
+                    </article>
+
+                    <article class="project-card highlight-project fade-in-section delay-1">
+                        <div class="project-thumb" style="background-image: url('assets/project-placeholder.png')">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Blacmelo Clothing</h3>
+                            <p class="project-desc">Shopify store management and theme customization.</p>
+                            <div class="project-stack">
+                                <span>Shopify</span><span>Liquid</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="link-item">View Details <i class="ph ph-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <a href="project-details.html?id=blacmelo" class="project-card-link"
+                            aria-label="View Project"></a>
+                    </article>
+
+                    <!-- Normal -->
+                    <article class="project-card fade-in-section delay-2">
+                        <div class="project-thumb" style="background-image: url('assets/donorhub.png')"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">Donorhub System</h3>
+                            <p class="project-desc">Community platform for donations and NGO management.</p>
+                            <div class="project-stack">
+                                <span>Java</span><span>SQL</span><span>Web</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="link-item">View Details <i class="ph ph-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <a href="project-details.html?id=donorhub" class="project-card-link"
+                            aria-label="View Project"></a>
+                    </article>
+
+                    <article class="project-card fade-in-section">
+                        <div class="project-thumb" style="background-image: url('assets/project-placeholder.png')">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Prompt Generator</h3>
+                            <p class="project-desc">API-based tool for generating custom AI prompts.</p>
+                            <div class="project-stack">
+                                <span>JS</span><span>API</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="link-item">View Details <i class="ph ph-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <a href="project-details.html?id=prompt-gen" class="project-card-link"
+                            aria-label="View Project"></a>
+                    </article>
+
+                    <article class="project-card fade-in-section delay-1">
+                        <div class="project-thumb" style="background-image: url('assets/project-placeholder.png')">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Weather App</h3>
+                            <p class="project-desc">Real-time weather forecast application.</p>
+                            <div class="project-stack">
+                                <span>API</span><span>JS</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="link-item">View Details <i class="ph ph-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <a href="project-details.html?id=weather" class="project-card-link"
+                            aria-label="View Project"></a>
+                    </article>
+
+                    <article class="project-card fade-in-section delay-2">
+                        <div class="project-thumb" style="background-image: url('assets/project-placeholder.png')">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Calculator</h3>
+                            <p class="project-desc">Web-based calculator with clean UI.</p>
+                            <div class="project-stack">
+                                <span>HTML</span><span>JS</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="link-item">View Details <i class="ph ph-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <a href="project-details.html?id=calculator" class="project-card-link"
+                            aria-label="View Project"></a>
+                    </article>
+
+                    <article class="project-card fade-in-section">
+                        <div class="project-thumb" style="background-image: url('assets/project-placeholder.png')">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Form Validation</h3>
+                            <p class="project-desc">Client-side form validation practice page.</p>
+                            <div class="project-stack">
+                                <span>JS</span><span>Regex</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="link-item">View Details <i class="ph ph-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        <a href="project-details.html?id=form-valid" class="project-card-link"
+                            aria-label="View Project"></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section bg-alt">
+            <div class="container">
+                <h2 class="section-title center">Experience</h2>
+                <div class="timeline">
+                    <!-- Experience Item 1 -->
+                    <div class="timeline-item fade-in-section">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Current</div>
+                            <h3 class="timeline-role">Junior Developer & Freelancer</h3>
+                            <span class="timeline-org">Freelance / Self-Employed</span>
+                            <p>Over 1 year of hands-on experience building websites. Leveraging AI tools for rapid
+                                development.</p>
+                            <ul class="timeline-details">
+                                <li>Built Blesty, Shantha Aluminium, and Huamanlly websites.</li>
+                                <li>Managed Shopify stores like Blacmelo.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 2 -->
+                    <div class="timeline-item fade-in-section delay-1">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2023 - 2024</div>
+                            <h3 class="timeline-role">Web Development Intern</h3>
+                            <span class="timeline-org">Tech Company</span>
+                            <p>Assisted in the development of internal tools and maintained legacy codebases using HTML,
+                                CSS, and JavaScript.</p>
+                            <div style="margin-top: 0.5rem;">
+                                <a href="#" class="btn btn-outline"
+                                    style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">View Certificate</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section">
+            <div class="container">
+                <h2 class="section-title center">Certifications</h2>
+                <div class="certs-grid">
+                    <!-- Udemy -->
+                    <div class="cert-card fade-in-section">
+                        <img src="assets/certificate-placeholder.png" alt="Certificate" class="cert-thumb">
+                        <div class="cert-content">
+                            <h3>Complete Web Developer</h3>
+                            <span class="cert-issuer">Udemy</span>
+                            <a href="#" class="cert-link">View Certificate</a>
+                        </div>
+                    </div>
+                    <div class="cert-card fade-in-section delay-1">
+                        <img src="assets/certificate-placeholder.png" alt="Certificate" class="cert-thumb">
+                        <div class="cert-content">
+                            <h3>Foundations of Web Dev</h3>
+                            <span class="cert-issuer">Udemy</span>
+                            <a href="#" class="cert-link">View Certificate</a>
+                        </div>
+                    </div>
+
+                    <!-- LinkedIn -->
+                    <div class="cert-card fade-in-section delay-2">
+                        <img src="assets/certificate-placeholder.png" alt="Certificate" class="cert-thumb">
+                        <div class="cert-content">
+                            <h3>Responsive Layout</h3>
+                            <span class="cert-issuer">LinkedIn Learning</span>
+                            <a href="#" class="cert-link">View Certificate</a>
+                        </div>
+                    </div>
+                    <div class="cert-card fade-in-section">
+                        <img src="assets/certificate-placeholder.png" alt="Certificate" class="cert-thumb">
+                        <div class="cert-content">
+                            <h3>Bootstrap 5 Essentials</h3>
+                            <span class="cert-issuer">LinkedIn Learning</span>
+                            <a href="#" class="cert-link">View Certificate</a>
+                        </div>
+                    </div>
+                    <div class="cert-card fade-in-section delay-1">
+                        <img src="assets/certificate-placeholder.png" alt="Certificate" class="cert-thumb">
+                        <div class="cert-content">
+                            <h3>JavaScript Essentials</h3>
+                            <span class="cert-issuer">LinkedIn Learning</span>
+                            <a href="#" class="cert-link">View Certificate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section bg-alt">
+            <div class="container contact-container fade-in-section">
+                <div class="contact-info">
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p>I'm currently open to new opportunities. Whether you have a question or just want to say hi, I'll
+                        try my best to get back to you!</p>
+                    <div class="contact-links">
+                        <a href="mailto:email@example.com" class="contact-link-item">
+                            <i class="ph ph-envelope"></i> email@example.com
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="contact-link-item">
+                            <i class="ph ph-linkedin-logo"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com" target="_blank" class="contact-link-item">
+                            <i class="ph ph-github-logo"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="Hello, I'd like to talk about..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-copy">
+                &copy; 2026 Abish. Built with Code & Coffee.
+            </div>
+            <button id="scrollToTop" class="scroll-top" aria-label="Scroll to top">
+                <i class="ph ph-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
